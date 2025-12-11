@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8>"
+<meta http-equiv="X-UA-competible" content""width=device-width, initial-scale=1.0">
+<title>JavascriptInternal</title>
+</head>
+
+<body>
+<script>
+//latihan tahun kabisat//
+let tahun_kabisat=1600
+while (tahun_kabisat<2025){
+	if (tahun_kabisat%4!==0){
+	console.log(`tahun kabisat ${tahun_kabisat} bukan tahun kabisat`)
+}else if (tahun_kabisat%100!==0){
+	console.log(`tahun kabisat ${tahun_kabisat} adalah tahun kabisat`)
+}else if (tahun_kabisat%400!==0){
+	console.log(`tahun kabisat ${tahun_kabisat} bukan tahun kabisat`)
+}else {
+	console.log(`tahun kabisat ${tahun_kabisat} adalah tahun kabisat`)
+	}
+	tahun_kabisat++
+}
+
+//latihan 1//
+let jam=30000
+let botol=25000
+let buku1pack=50000
+const totalharga=jam+botol+buku1pack
+if (totalharga>10000){
+const potongan=0.1*totalharga
+const hargaakhir=totalharga-potongan
+console.log(`harga akhir adalah ${hargaakhir}`)
+}else{
+	console.log(`harga yang harus dibayar adalah ${totalharga}`)
+	
+}
+
+//latihan 2//
+let jam_lembur=6
+if (jam_lembur<6){
+	console.log(`gaji lembur ${Rp.100.000}`)
+}else if (jam_lembur==6){
+	console.log(`gaji lembur ${Rp.200.000}`)
+}else{
+	console.log(`gaji lembur ${Rp.300.000}`)
+}
+	
+
+
+
+</script>
+</body>
+</html>

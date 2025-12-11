@@ -1,0 +1,47 @@
+<!DOCTYPE HTML>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta http-equiv="X-UA-Compatib le" content="IE=edge">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Javascript internal</title>
+</head>
+<body>
+<script>
+
+//lkpd 3 no 1//
+let buah = 1
+const hargabuah = buah * 10 * 500 //ini hasinya jadi 5000//
+const diskon = 0.05 * hargabuah //hasilnya jadi 250
+const harga_setelah_diskon = hargabuah-diskon
+console.log (`harganya adalah ${hargabuah}`)
+console.log (`terkena diskon 5% ${diskon}`)
+console.log (`harga setelah diskon adalah ${harga_setelah_diskon}`)
+
+//lkpd 3 no 2//
+let angka = 1234567
+const satuan = angka % 10//hasilnya sisanya adalah 7//
+const puluhan = Math.floor ((angka % 100) / 10)
+//hasil mood 67:10= 6,7 dan di Math.floor jadi 6//
+const ratusan = Math.floor ((angka % 100) / 100)
+//hasil mod adalah 567 lalu dibagi 100 jadi 5,67//
+//dan di math.floor jadi 6//
+console.log (`satuannya adalah :$ {satuan}`)
+console.log ("puluhan",puluhan)
+console.log ("ratusan",ratusan)
+
+//lkpd 3 no3//
+let suhu = 200
+let fahren = 5/9*suhu+32
+if(fahren >300){
+	console.log ("panas")
+}else if (fahren <250){
+	console.log ("dingin")
+}else{
+	console.log("normal")
+}
+
+</script>
+</body>
+</html>
+

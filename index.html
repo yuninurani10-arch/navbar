@@ -1,0 +1,43 @@
+<!DOCTYPE HTML>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta http-equiv="X-UA-Compatib le" content="IE=edge">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Javascript internal</title>
+</head>
+<body>
+<script>
+//lkpd 2 no 1//
+let nama_karyawan="aldo"
+let gaji_pokok=5000000
+const tunjangan=0.2*gaji_pokok
+const pajak=0.15*(gaji_pokok+tunjangan)
+const gaji_bersih=gaji_pokok+tunjangan-pajak
+
+console.log(`nama karyawan ${nama_karyawan}`)
+console.log(`tunjangan adalah ${tunjangan}`)
+console.log(`pajaknya adalah ${pajak}`)
+console.log("gaji bersihnya_adalah",gaji_bersih)
+
+//lkpd 2 no 2//
+let jam= 1
+let menit=30
+let detik=40
+const hasil=(jam*3600)+(menit*60)+(detik)
+console.log(`total detik ${hasil}`)
+
+//lkpd 2 no 3//
+let total_detik=5440
+const totaljam=Math.floor(total_detik/3600)//1,8//
+//dia akan mengambil pembulatan menjadi 1 atau angka depannya//
+const sisadetikjam=total_detik %3600//hasilnya 1840//
+const detikmenit=Math.floor (sisadetikjam/60)//1840:60=30,4//
+const sisadetik=sisadetikjam %60//maka sisanya 40//
+console.log(`jam : ${totaljam}`)
+console.log(`menit : ${detikmenit}`)
+console.log(`sisa detik : ${sisadetik}`)
+
+</script>
+</body>
+</html>

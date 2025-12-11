@@ -1,0 +1,24 @@
+<html>
+<head>
+<body>
+<title>Belajar html dan css</title>
+<style>
+	h2{
+		color:green;
+	}
+</style>
+<link rel="stylesheet" href="stail.css">
+</head>
+</style>
+<body>
+<!-- menerapkan inline css-->
+<h1 style="color:blue;">inline css</h1>
+<p style="color:red;">inline css</p>
+<hr>
+<!--menerapkan internal css-->
+<h2>internal css</h2>
+<p>internal css</p>
+<hr>
+<!--menerapkan eksternal css-->
+<h3>eksternal css</h3>
+

@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8>"
+<meta http-equiv="X-UA-competible" content""width=device-width, initial-scale=1.0">
+<title>JavascriptInternal</title>
+</head>
+
+<body>
+<script>
+<!--lkpd2 No 1-->
+let nama_karyawan="kacang"
+let gaji_pokok=500
+
+const tunjangan=0.2*gaji_pokok
+const pajak=0.15*(gaji_pokok+tunjangan)
+const gaji_bersih=gaji_pokok+tunjangan-pajak
+
+console.log(`namanya adalah ${nama_karyawan}`)
+console.log(`pajaknya adalah ${pajak}`)
+console.log(`tunjangannya adalah ${tunjangan}`)
+console.log(`gaji bersihnya adalah ${gaji_bersih}`)
+
+<!--lkpd 2 No 2-->
+let jam = 1
+let menit = 30
+let detik = 40
+const hasil = (jam*3600)+(menit*60)+(detik)
+console.log (`total detik ${hasil}`)
+
+<!--lkpd 2 no 3-->
+let total_detik = 5440
+const totaljam = Math.floor(total_detik/3600)
+const sisadetikjam = total_detik %3600
+const detikmenit = Math.floor (sisadetikjam/60)
+const sisadetik = sisadetikjam %60
+console.log (`jam : ${totaljam}`)
+console.log (`menit : ${detikmenit}`)
+console.log (`sisa detik : ${sisadetik}`)
+
+<!--lkpd 5 no 1-->
+for (let ali= 1; ali <=50; ali++) {
+	console.log (ali);
+}
+
+//no2//
+let i=0
+while (i< 50) {
+	if(i%2==1){
+	console.log (i)
+	}
+	i++
+	
+}
+
+//no 3//
+let A=0
+while (A<50) {
+	if (A%2==0){
+	console.log(A)
+	}
+	A++
+}
+
+//no 4//
+let B=0
+while (B<50){
+	if (B%2==1){
+	console.log(`Bilangan ${B}adalah bilangan ganjil`)
+	}
+	if (B%2==0){
+		console.log(`Bilangan ${B}adalah bilangan genap`)
+	}
+	B++
+}
+</script>
+</body>
+</html>
